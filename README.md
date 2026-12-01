@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/translate-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/translate_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Slash Commands` `Context Menu` `Translate` `Languages` `Utility`
 
 ## 🚀 Setup
