@@ -2,7 +2,7 @@
 
 > A Discord translation bot that needs no API key: /translate converts text to any of 20 languages (the source language is detected automatically), plus a message menu: right-click any message, then Apps, then «ترجمة الرسالة», to translate it into the default language. It uses the free MyMemory service, with a cooldown against spam and a 250-character limit per request.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/translate-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/translate_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/translate-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/translate_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -42,6 +42,6 @@ node index.js
 بوت ديسكورد ترجمة بدون مفتاح API: أمر /translate يترجم النص لأي لغة من 20 لغة (ويكتشف لغة النص تلقائياً)، وكمان قائمة الرسالة: كليك يمين على أي رسالة ثم Apps ثم «ترجمة الرسالة» وتترجمها للغة الافتراضية. يستخدم خدمة MyMemory المجانية، وفيه كولداون يمنع السبام وحد 250 حرف للطلب.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/translate-bot/releases)
